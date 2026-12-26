@@ -1,0 +1,12 @@
+# Default Signature Database for c-antivirus-engine
+# Format:
+#   SHA256:<SignatureName>:<64-char-hex-sha256>
+#   HEX:<SignatureName>:<space-separated-hex-bytes-with-optional-??-wildcards>
+
+# Official EICAR Standard Anti-Virus Test File (harmless industry test signature)
+SHA256:EICAR.Test.File.SHA256:275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f
+HEX:EICAR.Test.File.Pattern:58 35 4F 21 50 25 40 41 50 5B 34 5C 50 5A 58 35 34 28 50 5E 29 37 43 43 29 37 7D 24 45 49 43 41 52
+
+# Synthetic benign test signatures for unit/integration testing
+HEX:Test.ReverseShell.Marker:2F 62 69 6E 2F 73 68 20 2D 69 20 3E 26 20 2F 64 65 76 2F 74 63 70 2F
+HEX:Test.Wildcard.PE.Stub:DE AD ?? ?? BE EF CA FE
