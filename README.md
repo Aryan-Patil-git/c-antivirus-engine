@@ -89,3 +89,9 @@ Infected      : 0
 Suspicious    : 0
 Skipped/Error : 0 / 0
 ```
+
+## Known Limitations & Future Improvements
+
+- **Educational signature set:** `signatures/default.db` ships with a minimal test/demo signature set (1 SHA-256 hash, 3 hex patterns) rather than a live malware feed.
+- **Static scanning only:** Performs signature matching and Shannon entropy / ELF-PE header heuristics without behavioral sandboxing or archive unpacking.
+- **Future work:** Add Aho-Corasick multi-pattern automaton for faster scanning on large signature databases, YARA rule subset support, and multi-threaded directory scanning.
